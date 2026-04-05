@@ -1,0 +1,17 @@
+servlet\LogoutServlet.class
+decorator\CafeDecorator.class
+decorator\ChocolateDecorator.class
+decorator\CafeBase.class
+decorator\Cafe.class
+model\Circulo.class
+decorator\LecheDecorator.class
+model\Figura.class
+servlet\LoginServlet.class
+servlet\FiguraServlet.class
+com\mycompany\tarea1\JakartaRestConfiguration.class
+com\mycompany\tarea1\resources\JakartaEE10Resource.class
+service\CafeService.class
+model\Cuadrado.class
+service\FiguraService.class
+factory\FiguraFactory.class
+servlet\CafeServlet.class
